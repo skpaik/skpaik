@@ -1,14 +1,13 @@
 # 👋 Hello, I'm Sudipta Kumar Paik
 
 🚀 **Senior Full Stack Developer** | 💻 Tech Enthusiast | 🌐 Open Source Contributor  
-🇩🇪 Based in Berlin, Germany | 🧳 Chancenkarte Visa Holder (Opportunity Card)  
-🔍 Open to Remote and Onsite Opportunities  
+🇩🇪 Based in Berlin, Germany
 
 ---
 
 ## 🧠 About Me
 
-I'm a passionate software engineer with over **15 years of professional experience** in designing, developing, and deploying robust, scalable, and secure applications. My strengths lie in **Full Stack Web Development**, **Cloud-Native Architecture**, and **AI-Augmented Workflows** using modern frameworks and tools.
+I'm a passionate software engineer with over **15+ years of professional experience** in designing, developing, and deploying robust, scalable, and secure applications. My strengths lie in **Full Stack Web Development**, **Cloud-Native Architecture**, and **AI-Augmented Workflows** using modern frameworks and tools.
 
 🔐 Experienced in building **privacy-first applications** (GDPR, HIPAA, PIPEDA)  
 🧪 Strong background in **CI/CD automation** and **TDD**  
@@ -38,7 +37,10 @@ Git, REST APIs, GraphQL, VS Code, IntelliJ, Jira, Trello, ClickUp
 
 ## 💼 Work Experience
 
-### 🧩 **Senior Software Engineer** – Techjays (Remote) `May 2024 – Present`
+### 🧩 **Senior Backend Engineer** – Wallround (Onsite) `November 2025 – Present`
+- Developing backend systems with NestJs
+
+### 🧩 **Senior Software Engineer** – Techjays (Remote) `May 2024 – October 2025`
 - Delivered secure and compliant backend systems with AWS KMS, Cognito, and DynamoDB  
 - Core contributor to **PolyAPI** – backend, frontend, CLI, and NPM packages  
 - Built CI/CD pipelines with GitHub Actions; achieved 90%+ test coverage  

@@ -73,15 +73,16 @@ REST APIs · GraphQL · Microservices · Serverless · TDD · Automated Testing 
 
 ## 🧩 Senior Backend Software Engineer — WallRound GmbH
 
-**November 2025 – Present · Berlin, Germany · On-site**
+**November 2025 – November 2026 · Berlin, Germany · On-site**
 
-Working on backend systems for a cloud-based retrofit platform.
+Worked on backend systems for a cloud-based retrofit platform.
 
-* Developing scalable backend services using **TypeScript and NestJS**
-* Designing and implementing REST APIs and backend business logic
-* Working with cloud-native architecture and modern software engineering practices
-* Contributing to system design, testing, debugging, and production-quality software
-* Collaborating with cross-functional engineering teams
+* Led the **data migration** from a legacy Strapi platform to the new NestJS services, moving files from Google Drive to **AWS S3** through an API
+* Worked in the team that moved the platform to an **event-driven NestJS microservice architecture**, contributing to design decisions throughout
+* Helped design the **shared core library** used by all microservices
+* Designed **OpenAPI specifications** and relational database schemas
+* Wrote unit and end-to-end tests and conducted code reviews
+* Clarified requirements with the frontend team, design and the product owner
 
 ---
 

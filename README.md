@@ -130,11 +130,11 @@ Led engineering initiatives across multiple web and cloud projects.
 
 ## 🔷 Wallround
 
-**API & Microservice Integration Platform**
+**Cloud-based retrofit platform**
 
 [wallround.app](https://wallround.app)
 
-A platform designed to simplify API and microservice integration for modern enterprises.
+A platform for planning and managing energy-efficient building renovations.
 
 **Technology:**
 

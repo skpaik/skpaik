@@ -55,7 +55,7 @@ More recently, I’ve been incorporating **AI-assisted development workflows** i
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square\&logo=terraform\&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=github-actions\&logoColor=white)
 
-**AWS:** S3 · Lambda · Cognito · KMS · DynamoDB · Textract · SQS · EC2 · Fargate · CDK · Route 53 · Glue
+**AWS:** S3 · Lambda · Cognito · KMS · DynamoDB · Textract · SQS · EC2 · Fargate · CDK · Route 53 · Glue · Bedrock · SST
 
 **Other:** GCP · Firebase · Serverless Framework · CI/CD · Infrastructure as Code, Terraform
 
@@ -186,6 +186,8 @@ I’m particularly interested in **serverless architectures, distributed systems
 # 🤖 AI & Modern Engineering
 
 I’m actively exploring the intersection of **AI and software engineering**.
+
+Daily tools: **Claude Code**. Also experienced with **GitHub Copilot, Codex, Cursor and Antigravity**.
 
 Current areas of interest include:
 
